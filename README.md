@@ -2,7 +2,7 @@
 <h1 align="center">Hi 👋, I'm Nguyen Chi Nguyen</h1>
 <h3 align="center">Embrace the bugs, for they teach us the value of perseverance and creativity.</h3>
 
-- 🌱 I’m currently learning **Spigot Plugin API, Pet care Development**
+- 🌱 I’m currently learning **Spigot Plugin API**
 
 - 👨‍💻 All of my projects are available at [github.com/DianNg25](https://github.com/DianNg25)
 
