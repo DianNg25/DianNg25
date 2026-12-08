@@ -1,32 +1,32 @@
-<h1 align="center">Chào bạn, mình là Nguyễn Chí Nguyên 👋</h1>
+<h1 align="center">Hi, I’m Nguyễn Chí Nguyên 👋</h1>
 
-<p align="center">Mình xây ứng dụng web và công cụ tiếng Việt cho cộng đồng game.</p>
+<p align="center">I build web apps and Vietnamese-language tools for gaming communities.</p>
 
 <p align="center">
-  <a href="https://github.com/DianNg25?tab=repositories">Tất cả dự án</a> ·
+  <a href="https://github.com/DianNg25?tab=repositories">All projects</a> ·
   <a href="mailto:ncn250803@gmail.com">Email</a> ·
   <a href="https://www.facebook.com/nguyen.nguyen.298949">Facebook</a>
 </p>
 
-## Dự án gần đây
+## Recent Projects
 
 ### [ABI Merchant Helper VI](https://github.com/DianNg25/abi-merchant-helper-vi)
 
-Bản Việt hóa Field Merchant cho *Arena Breakout: Infinite*. Dự án Việt hóa giao diện, đóng gói bộ cài Windows và hỗ trợ cập nhật ngay trong ứng dụng.
+A Vietnamese localization of Field Merchant for *Arena Breakout: Infinite*, with a translated interface, a Windows installer, and in-app updates.
 
-[**Tải bản Windows**](https://github.com/DianNg25/abi-merchant-helper-vi/releases/latest)
+[**Download for Windows**](https://github.com/DianNg25/abi-merchant-helper-vi/releases/latest)
 
 ### [TFT Nexus](https://github.com/DianNg25/tft-nexus)
 
-Công cụ tiếng Việt gợi ý đội hình Đấu Trường Chân Lý dựa trên lõi, Ấn và tướng Collab. Bạn có thể giữ tướng muốn chơi, xem cách xếp bàn và sao chép mã đội hình. Có bản Windows và HTML chạy offline.
+A Vietnamese-language Teamfight Tactics companion that recommends team compositions based on Augments, Emblems, and Collab champions. Keep your preferred champions in the lineup, preview board positioning, and copy team codes. Windows and standalone HTML builds work offline.
 
-[**Xem các bản phát hành**](https://github.com/DianNg25/tft-nexus/releases)
+[**View releases**](https://github.com/DianNg25/tft-nexus/releases)
 
 ### [Task Manager](https://github.com/DianNg25/task-manager)
 
-Ứng dụng quản lý công việc cá nhân với bộ lọc trạng thái, cảnh báo hạn chót và lưu dữ liệu ngay trên trình duyệt. Xây dựng bằng React, TypeScript và Tailwind CSS.
+A personal task manager with status filters, deadline alerts, and local browser storage. Built with React, TypeScript, and Tailwind CSS.
 
-## Công nghệ
+## Tech Stack
 
 <p>
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" width="36" height="36" alt="JavaScript" />
@@ -36,4 +36,4 @@ Công cụ tiếng Việt gợi ý đội hình Đấu Trường Chân Lý dựa
   <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TailwindCSS-Dark.svg" width="36" height="36" alt="Tailwind CSS" />
 </p>
 
-Ngoài các dự án web, mình cũng quan tâm đến Java và đang tìm hiểu Spigot Plugin API.
+I also work with Java and am currently exploring the Spigot plugin API.
