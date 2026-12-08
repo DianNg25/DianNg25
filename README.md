@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I’m Nguyễn Chí Nguyên 👋</h1>
+<h1 align="center">Hi, I’m Nguyen Chi Nguyên 👋</h1>
 
 <p align="center">I build web apps and Vietnamese-language tools for gaming communities.</p>
 
